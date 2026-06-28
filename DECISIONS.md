@@ -68,3 +68,63 @@ Rule baseline vs ground truth across scenarios: **recall = 1.00, precision
 0.08–0.17**. The heuristic catches every real path but drowns in false
 positives — the explicit motivation for the GNN (recover precision/ranking
 without sacrificing recall).
+
+---
+
+## Phase 2 — GNN
+
+### D8. torch / torch_geometric are a lazy, optional dependency
+Only `gnn/*` and the evaluation harness import torch, and `api/state.py` /
+`risk_scorer` degrade to the rule baseline if torch is missing. **Rationale:**
+the graph build, simulator, risk formula and rule/RF baselines stay usable and
+testable without a GPU/PyG install; the GNN is additive.
+
+### D9. Train on a *population* of synthetic environments, split by environment
+The 70/15/15 split is over whole environments (not edges), and the dataset is a
+generated population of 40 varied environments — not the 3 named scenarios.
+**Rationale:** splitting by environment is the only way to prevent edge leakage;
+three environments are too few, so we synthesise many. The named scenarios are
+reserved as fixed demo/eval fixtures.
+
+### D10. Bidirectional message passing via synthetic reverse relations
+For every forward relation a `rev_<etype>` relation is added to the HeteroData
+so GAT messages flow both ways (a permission must inform its policy, a resource
+its permission). Only forward relations are scored/supervised.
+
+### D11. GNNExplainer via occlusion + saliency, not the PyG `Explainer` class
+PyG's hetero edge-level explainer API is unstable across releases. We implement
+the GNNExplainer *principle* directly: edge-occlusion importance (mask an edge,
+measure the target score drop) plus gradient feature-saliency. Always available,
+version-independent, and faithful. For node-feature-driven predictions (e.g. a
+`HAS_POLICY` edge) occlusion is legitimately ~0 and saliency carries the
+explanation.
+
+## Phase 3 — Risk engine
+
+### D12. Pattern-complete primitive matching
+A multi-action pattern (e.g. PassRole+RunInstances) is only flagged as an
+escalation primitive when the holder holds **every** action in it. **Rationale:**
+some pattern actions (`lambda:InvokeFunction`) are also benign in isolation;
+requiring completeness removes false escalation points and makes the remediation
+target the real primitive (the highest-weight control-plane action).
+
+### D13. Detection sub-score is a logging proxy
+We do not model CloudTrail/GuardDuty configuration. `detection_likelihood` is a
+proxy: control-plane actions (heavily logged) score higher than data-plane.
+Documented as a simplification; the risk weights make it the smallest term.
+
+## Phase 5 — Evaluation
+
+### D14. Ablation = feature-group occlusion on the trained model
+"Remove each node-feature type" is implemented as zeroing each node kind's
+feature matrix at inference and measuring the AUROC drop, rather than retraining
+per ablation. **Rationale:** orders of magnitude cheaper and still a faithful
+measure of how much the trained model relies on each feature group.
+
+## Phase 6 — Serving
+
+### D15. Dashboard runs the pipeline inline (not only via the API)
+The Streamlit app loads the model and runs scan/explain directly (with the API
+available separately). **Rationale:** guarantees `docker-compose up` yields a
+working dashboard even if the API container is slow to start, and keeps the demo
+path single-process for graders.
