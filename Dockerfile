@@ -13,9 +13,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Install CPU-only torch first (smaller image), then the rest. torch==2.5.1 is
-# then already satisfied when requirements.txt is processed.
+# then already satisfied when requirements.txt is processed. Falls back to the
+# default PyPI build if the CPU index is unreachable (restricted networks).
 RUN pip install --upgrade pip \
-    && pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+    && (pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu \
+        || pip install torch==2.5.1)
 
 COPY requirements.txt .
 RUN pip install -r requirements.txt

@@ -1,0 +1,150 @@
+{
+  "scan_id": "44194b34-c6e8-4b0f-b736-98ccbdee541b",
+  "environment": "aws_medium",
+  "model": "CloudGraphSec-GAT",
+  "total_paths_discovered": 88,
+  "high_risk_paths": 13,
+  "high_risk_threshold": 0.7,
+  "top_10_paths": [
+    {
+      "path_id": "fbaa81f6",
+      "source": "arn:aws:iam::123456789012:role/role-priv-h1-025",
+      "target": "arn:aws:iam::123456789012:role/role-priv-h1-025",
+      "hops": 2,
+      "risk_score": 0.7561,
+      "gnn_score": 1.0,
+      "blast_radius_score": 0.1556,
+      "exploitability_score": 1.0,
+      "detection_likelihood": 0.75,
+      "attack_technique": "iam:PassRole -> Lambda CreateFunction",
+      "mitre_mapping": "T1078.004",
+      "mitre_description": "Valid Accounts: Cloud Accounts",
+      "remediation": "Remove iam:PassRole from policy 'privesc-027' attached to 'role-priv-h1-025'",
+      "pattern_id": "passrole_lambda",
+      "edges": [
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h1-025",
+          "arn:aws:iam::123456789012:role/role-priv-h1-025#inline#privesc-027",
+          "HAS_POLICY"
+        ],
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h1-025#inline#privesc-027",
+          "perm::iam:PassRole",
+          "GRANTS"
+        ]
+      ]
+    },
+    {
+      "path_id": "be270e53",
+      "source": "arn:aws:iam::123456789012:role/role-priv-h1-031",
+      "target": "arn:aws:iam::123456789012:role/role-priv-h1-031",
+      "hops": 2,
+      "risk_score": 0.7539,
+      "gnn_score": 1.0,
+      "blast_radius_score": 0.1444,
+      "exploitability_score": 1.0,
+      "detection_likelihood": 0.75,
+      "attack_technique": "iam:PassRole -> EC2 RunInstances with privileged role",
+      "mitre_mapping": "T1078.004",
+      "mitre_description": "Valid Accounts: Cloud Accounts",
+      "remediation": "Remove iam:PassRole from policy 'privesc-033' attached to 'role-priv-h1-031'",
+      "pattern_id": "passrole_ec2",
+      "edges": [
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h1-031",
+          "arn:aws:iam::123456789012:role/role-priv-h1-031#inline#privesc-033",
+          "HAS_POLICY"
+        ],
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h1-031#inline#privesc-033",
+          "perm::iam:PassRole",
+          "GRANTS"
+        ]
+      ]
+    },
+    {
+      "path_id": "7ea10a9b",
+      "source": "arn:aws:iam::123456789012:role/role-priv-h0-035",
+      "target": "arn:aws:iam::123456789012:role/role-priv-h0-035",
+      "hops": 2,
+      "risk_score": 0.7539,
+      "gnn_score": 1.0,
+      "blast_radius_score": 0.1444,
+      "exploitability_score": 1.0,
+      "detection_likelihood": 0.75,
+      "attack_technique": "iam:PassRole -> EC2 RunInstances with privileged role",
+      "mitre_mapping": "T1078.004",
+      "mitre_description": "Valid Accounts: Cloud Accounts",
+      "remediation": "Remove iam:PassRole from policy 'privesc-037' attached to 'role-priv-h0-035'",
+      "pattern_id": "passrole_ec2",
+      "edges": [
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h0-035",
+          "arn:aws:iam::123456789012:role/role-priv-h0-035#inline#privesc-037",
+          "HAS_POLICY"
+        ],
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h0-035#inline#privesc-037",
+          "perm::iam:PassRole",
+          "GRANTS"
+        ]
+      ]
+    },
+    {
+      "path_id": "53991ad5",
+      "source": "arn:aws:iam::123456789012:role/role-priv-h1-045",
+      "target": "arn:aws:iam::123456789012:role/role-priv-h1-045",
+      "hops": 2,
+      "risk_score": 0.725,
+      "gnn_score": 1.0,
+      "blast_radius_score": 0.0,
+      "exploitability_score": 1.0,
+      "detection_likelihood": 0.75,
+      "attack_technique": "iam:PassRole -> Glue CreateDevEndpoint",
+      "mitre_mapping": "T1078.004",
+      "mitre_description": "Valid Accounts: Cloud Accounts",
+      "remediation": "Remove iam:PassRole from policy 'privesc-047' attached to 'role-priv-h1-045'",
+      "pattern_id": "passrole_glue",
+      "edges": [
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h1-045",
+          "arn:aws:iam::123456789012:role/role-priv-h1-045#inline#privesc-047",
+          "HAS_POLICY"
+        ],
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h1-045#inline#privesc-047",
+          "perm::iam:PassRole",
+          "GRANTS"
+        ]
+      ]
+    },
+    {
+      "path_id": "02aa08da",
+      "source": "arn:aws:iam::123456789012:role/role-priv-h0-001",
+      "target": "arn:aws:iam::123456789012:role/role-priv-h0-001",
+      "hops": 2,
+      "risk_score": 0.725,
+      "gnn_score": 1.0,
+      "blast_radius_score": 0.0,
+      "exploitability_score": 1.0,
+      "detection_likelihood": 0.75,
+      "attack_technique": "iam:PassRole -> CloudFormation CreateStack",
+      "mitre_mapping": "T1078.004",
+      "mitre_description": "Valid Accounts: Cloud Accounts",
+      "remediation": "Remove iam:PassRole from policy 'privesc-003' attached to 'role-priv-h0-001'",
+      "pattern_id": "passrole_cloudformation",
+      "edges": [
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h0-001",
+          "arn:aws:iam::123456789012:role/role-priv-h0-001#inline#privesc-003",
+          "HAS_POLICY"
+        ],
+        [
+          "arn:aws:iam::123456789012:role/role-priv-h0-001#inline#privesc-003",
+          "perm::iam:PassRole",
+          "GRANTS"
+        ]
+      ]
+    }
+  ]
+}
