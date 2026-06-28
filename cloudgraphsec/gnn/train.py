@@ -159,15 +159,21 @@ def load_model(path: str = DEFAULT_CKPT, sample_record: EnvRecord = None,
 # --------------------------------------------------------------------------- #
 def train(cfg: TrainConfig, ckpt_path: str = DEFAULT_CKPT, verbose: bool = True
           ) -> Tuple[CloudGraphSecGNN, History, Dict[str, float]]:
-    torch.manual_seed(cfg.seed)
-    np.random.seed(cfg.seed)
-    device = cfg.device
-
     records = generate_dataset(num_envs=cfg.num_envs, seed=cfg.seed)
     splits = split_by_environment(records, seed=cfg.seed)
     if verbose:
         print(f"Environments: train={len(splits['train'])} "
               f"val={len(splits['val'])} test={len(splits['test'])}")
+    return train_on_split(splits, cfg, ckpt_path=ckpt_path, verbose=verbose)
+
+
+def train_on_split(splits: Dict[str, List[EnvRecord]], cfg: TrainConfig,
+                   ckpt_path: str = DEFAULT_CKPT, verbose: bool = True
+                   ) -> Tuple[CloudGraphSecGNN, History, Dict[str, float]]:
+    """Train the GAT on a pre-computed environment split (train/val/test)."""
+    torch.manual_seed(cfg.seed)
+    np.random.seed(cfg.seed)
+    device = cfg.device
 
     model = build_model(cfg.hidden_dim, cfg.num_layers, cfg.heads, cfg.dropout).to(device)
     # Materialise lazy params with one forward pass before building the optimizer.

@@ -124,7 +124,7 @@ def occlusion_importance(model, bundle: HeteroBundle, target: GraphEdge,
                 continue
             pert_score = float(torch.sigmoid(torch.tensor(pert_logit)))
             importance = base_score - pert_score
-            if abs(importance) < 1e-4:
+            if abs(importance) < 1e-6:
                 continue
             results.append({
                 "edge": list(e),
