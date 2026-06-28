@@ -1,0 +1,3396 @@
+{
+  "UserDetailList": [
+    {
+      "UserName": "user-0000",
+      "Arn": "arn:aws:iam::123456789012:user/user-0000",
+      "UserId": "AIDA00000000",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4",
+        "group-ops-1",
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-004",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-004"
+        },
+        {
+          "PolicyName": "app-policy-009",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-009"
+        },
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        },
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-003",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-003"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0001",
+      "Arn": "arn:aws:iam::123456789012:user/user-0001",
+      "UserId": "AIDA00000001",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-011",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-011"
+              }
+            ]
+          }
+        },
+        {
+          "PolicyName": "privesc-003",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "iam:AttachUserPolicy"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0002",
+      "Arn": "arn:aws:iam::123456789012:user/user-0002",
+      "UserId": "AIDA00000002",
+      "Path": "/",
+      "GroupList": [
+        "group-data-2"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        },
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        },
+        {
+          "PolicyName": "app-policy-009",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-009"
+        },
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0003",
+      "Arn": "arn:aws:iam::123456789012:user/user-0003",
+      "UserId": "AIDA00000003",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4",
+        "group-sec-3",
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0004",
+      "Arn": "arn:aws:iam::123456789012:user/user-0004",
+      "UserId": "AIDA00000004",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0005",
+      "Arn": "arn:aws:iam::123456789012:user/user-0005",
+      "UserId": "AIDA00000005",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-004",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-004"
+        },
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0006",
+      "Arn": "arn:aws:iam::123456789012:user/user-0006",
+      "UserId": "AIDA00000006",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0",
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0007",
+      "Arn": "arn:aws:iam::123456789012:user/user-0007",
+      "UserId": "AIDA00000007",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-009",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-009"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-003",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-003"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0008",
+      "Arn": "arn:aws:iam::123456789012:user/user-0008",
+      "UserId": "AIDA00000008",
+      "Path": "/",
+      "GroupList": [
+        "group-data-2"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "user-0008-inline",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:InvokeFunction",
+                  "lambda:GetFunction",
+                  "lambda:ListFunctions"
+                ],
+                "Resource": [
+                  "arn:aws:lambda:::*"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "PolicyName": "assume-role-app-002",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-002"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0009",
+      "Arn": "arn:aws:iam::123456789012:user/user-0009",
+      "UserId": "AIDA00000009",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        },
+        {
+          "PolicyName": "app-policy-011",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-011"
+        },
+        {
+          "PolicyName": "app-policy-017",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-017"
+        },
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        },
+        {
+          "PolicyName": "app-policy-019",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-019"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0010",
+      "Arn": "arn:aws:iam::123456789012:user/user-0010",
+      "UserId": "AIDA00000010",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-001",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-001"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0011",
+      "Arn": "arn:aws:iam::123456789012:user/user-0011",
+      "UserId": "AIDA00000011",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-019",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-019"
+        },
+        {
+          "PolicyName": "app-policy-001",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-001"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0012",
+      "Arn": "arn:aws:iam::123456789012:user/user-0012",
+      "UserId": "AIDA00000012",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4",
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-014",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-014"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0013",
+      "Arn": "arn:aws:iam::123456789012:user/user-0013",
+      "UserId": "AIDA00000013",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        },
+        {
+          "PolicyName": "app-policy-019",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-019"
+        },
+        {
+          "PolicyName": "app-policy-006",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-006"
+        },
+        {
+          "PolicyName": "app-policy-000",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-000"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0014",
+      "Arn": "arn:aws:iam::123456789012:user/user-0014",
+      "UserId": "AIDA00000014",
+      "Path": "/",
+      "GroupList": [
+        "group-data-2"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-006",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-006"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-010",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-010"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0015",
+      "Arn": "arn:aws:iam::123456789012:user/user-0015",
+      "UserId": "AIDA00000015",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3",
+        "group-ops-1",
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        },
+        {
+          "PolicyName": "app-policy-000",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-000"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0016",
+      "Arn": "arn:aws:iam::123456789012:user/user-0016",
+      "UserId": "AIDA00000016",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0017",
+      "Arn": "arn:aws:iam::123456789012:user/user-0017",
+      "UserId": "AIDA00000017",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-006",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-006"
+        },
+        {
+          "PolicyName": "app-policy-014",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-014"
+        },
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0018",
+      "Arn": "arn:aws:iam::123456789012:user/user-0018",
+      "UserId": "AIDA00000018",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        },
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0019",
+      "Arn": "arn:aws:iam::123456789012:user/user-0019",
+      "UserId": "AIDA00000019",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0020",
+      "Arn": "arn:aws:iam::123456789012:user/user-0020",
+      "UserId": "AIDA00000020",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-019",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-019"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "privesc-001",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "iam:AttachRolePolicy"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0021",
+      "Arn": "arn:aws:iam::123456789012:user/user-0021",
+      "UserId": "AIDA00000021",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-013",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-013"
+        },
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-007",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-007"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0022",
+      "Arn": "arn:aws:iam::123456789012:user/user-0022",
+      "UserId": "AIDA00000022",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        },
+        {
+          "PolicyName": "app-policy-009",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-009"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0023",
+      "Arn": "arn:aws:iam::123456789012:user/user-0023",
+      "UserId": "AIDA00000023",
+      "Path": "/",
+      "GroupList": [
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-016",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-016"
+        },
+        {
+          "PolicyName": "app-policy-001",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-001"
+        },
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0024",
+      "Arn": "arn:aws:iam::123456789012:user/user-0024",
+      "UserId": "AIDA00000024",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-008",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-008"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0025",
+      "Arn": "arn:aws:iam::123456789012:user/user-0025",
+      "UserId": "AIDA00000025",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0",
+        "group-data-2"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-017",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-017"
+        },
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-002",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-002"
+              }
+            ]
+          }
+        },
+        {
+          "PolicyName": "assume-role-app-008",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-008"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0026",
+      "Arn": "arn:aws:iam::123456789012:user/user-0026",
+      "UserId": "AIDA00000026",
+      "Path": "/",
+      "GroupList": [
+        "group-data-2"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0027",
+      "Arn": "arn:aws:iam::123456789012:user/user-0027",
+      "UserId": "AIDA00000027",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4",
+        "group-data-2",
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-017",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-017"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0028",
+      "Arn": "arn:aws:iam::123456789012:user/user-0028",
+      "UserId": "AIDA00000028",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-005",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-005"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0029",
+      "Arn": "arn:aws:iam::123456789012:user/user-0029",
+      "UserId": "AIDA00000029",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-006",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-006"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0030",
+      "Arn": "arn:aws:iam::123456789012:user/user-0030",
+      "UserId": "AIDA00000030",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-014",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-014"
+        },
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0031",
+      "Arn": "arn:aws:iam::123456789012:user/user-0031",
+      "UserId": "AIDA00000031",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-000",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-000"
+        },
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0032",
+      "Arn": "arn:aws:iam::123456789012:user/user-0032",
+      "UserId": "AIDA00000032",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0",
+        "group-data-2",
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-009",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-009"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0033",
+      "Arn": "arn:aws:iam::123456789012:user/user-0033",
+      "UserId": "AIDA00000033",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-011",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-011"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0034",
+      "Arn": "arn:aws:iam::123456789012:user/user-0034",
+      "UserId": "AIDA00000034",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-004",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-004"
+        },
+        {
+          "PolicyName": "app-policy-000",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-000"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "privesc-005",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "iam:PassRole",
+                  "cloudformation:CreateStack"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0035",
+      "Arn": "arn:aws:iam::123456789012:user/user-0035",
+      "UserId": "AIDA00000035",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-010",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-010"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "user-0036",
+      "Arn": "arn:aws:iam::123456789012:user/user-0036",
+      "UserId": "AIDA00000036",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4",
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-011",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-011"
+        },
+        {
+          "PolicyName": "app-policy-009",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-009"
+        },
+        {
+          "PolicyName": "app-policy-016",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-016"
+        },
+        {
+          "PolicyName": "app-policy-001",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-001"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0037",
+      "Arn": "arn:aws:iam::123456789012:user/user-0037",
+      "UserId": "AIDA00000037",
+      "Path": "/",
+      "GroupList": [
+        "group-dev-0",
+        "group-ops-1"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-010",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-010"
+        },
+        {
+          "PolicyName": "app-policy-013",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-013"
+        },
+        {
+          "PolicyName": "app-policy-006",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-006"
+        },
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0038",
+      "Arn": "arn:aws:iam::123456789012:user/user-0038",
+      "UserId": "AIDA00000038",
+      "Path": "/",
+      "GroupList": [
+        "group-ops-1",
+        "group-data-2",
+        "group-sec-3"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-003",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-003"
+        }
+      ],
+      "UserPolicyList": []
+    },
+    {
+      "UserName": "user-0039",
+      "Arn": "arn:aws:iam::123456789012:user/user-0039",
+      "UserId": "AIDA00000039",
+      "Path": "/",
+      "GroupList": [
+        "group-qa-4"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-014",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-014"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "assume-role-app-008",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "sts:AssumeRole",
+                "Resource": "arn:aws:iam::123456789012:role/role-app-008"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "GroupDetailList": [
+    {
+      "GroupName": "group-dev-0",
+      "Arn": "arn:aws:iam::123456789012:group/group-dev-0",
+      "GroupId": "AGPA00000000",
+      "Path": "/",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        }
+      ]
+    },
+    {
+      "GroupName": "group-ops-1",
+      "Arn": "arn:aws:iam::123456789012:group/group-ops-1",
+      "GroupId": "AGPA00000001",
+      "Path": "/",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        }
+      ]
+    },
+    {
+      "GroupName": "group-data-2",
+      "Arn": "arn:aws:iam::123456789012:group/group-data-2",
+      "GroupId": "AGPA00000002",
+      "Path": "/",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-014",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-014"
+        }
+      ]
+    },
+    {
+      "GroupName": "group-sec-3",
+      "Arn": "arn:aws:iam::123456789012:group/group-sec-3",
+      "GroupId": "AGPA00000003",
+      "Path": "/",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        },
+        {
+          "PolicyName": "app-policy-012",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-012"
+        }
+      ]
+    },
+    {
+      "GroupName": "group-qa-4",
+      "Arn": "arn:aws:iam::123456789012:group/group-qa-4",
+      "GroupId": "AGPA00000004",
+      "Path": "/",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-016",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-016"
+        },
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        }
+      ]
+    }
+  ],
+  "RoleDetailList": [
+    {
+      "RoleName": "role-app-000",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-000",
+      "RoleId": "AROA00000000",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0026"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-001",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-001"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-001",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-001",
+      "RoleId": "AROA00000001",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0010",
+                "arn:aws:iam::123456789012:user/user-0019"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-011",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-011"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-002",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-002",
+      "RoleId": "AROA00000002",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0008",
+                "arn:aws:iam::123456789012:user/user-0006",
+                "arn:aws:iam::123456789012:user/user-0025"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-002",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-002"
+        },
+        {
+          "PolicyName": "app-policy-013",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-013"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-003",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-003",
+      "RoleId": "AROA00000003",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0007",
+                "arn:aws:iam::123456789012:user/user-0029",
+                "arn:aws:iam::123456789012:user/user-0000"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        },
+        {
+          "PolicyName": "app-policy-003",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-003"
+        },
+        {
+          "PolicyName": "app-policy-008",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-008"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-004",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-004",
+      "RoleId": "AROA00000004",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0035",
+                "arn:aws:iam::123456789012:user/user-0005"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-005",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-005",
+      "RoleId": "AROA00000005",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0021",
+                "arn:aws:iam::123456789012:user/user-0028",
+                "arn:aws:iam::123456789012:user/user-0024"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-003",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-003"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-006",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-006",
+      "RoleId": "AROA00000006",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0002",
+                "arn:aws:iam::123456789012:user/user-0029"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-001",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-001"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-007",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-007",
+      "RoleId": "AROA00000007",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0021"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        },
+        {
+          "PolicyName": "app-policy-003",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-003"
+        },
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        },
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-008",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-008",
+      "RoleId": "AROA00000008",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0025",
+                "arn:aws:iam::123456789012:user/user-0039",
+                "arn:aws:iam::123456789012:user/user-0020"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-018",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-018"
+        },
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        },
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        },
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        },
+        {
+          "PolicyName": "app-policy-009",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-009"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-009",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-009",
+      "RoleId": "AROA00000009",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0032"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-008",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-008"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-010",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-010",
+      "RoleId": "AROA00000010",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0035",
+                "arn:aws:iam::123456789012:user/user-0014"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-015",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-015"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-app-011",
+      "Arn": "arn:aws:iam::123456789012:role/role-app-011",
+      "RoleId": "AROA00000011",
+      "Path": "/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::123456789012:user/user-0012",
+                "arn:aws:iam::123456789012:user/user-0036",
+                "arn:aws:iam::123456789012:user/user-0001"
+              ]
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        },
+        {
+          "PolicyName": "app-policy-001",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-001"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-svc-glue-000",
+      "Arn": "arn:aws:iam::123456789012:role/role-svc-glue-000",
+      "RoleId": "AROS00000000",
+      "Path": "/service-role/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "glue.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        },
+        {
+          "PolicyName": "app-policy-013",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-013"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-svc-lambda-001",
+      "Arn": "arn:aws:iam::123456789012:role/role-svc-lambda-001",
+      "RoleId": "AROS00000001",
+      "Path": "/service-role/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-016",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-016"
+        },
+        {
+          "PolicyName": "app-policy-007",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-007"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-svc-lambda-002",
+      "Arn": "arn:aws:iam::123456789012:role/role-svc-lambda-002",
+      "RoleId": "AROS00000002",
+      "Path": "/service-role/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        },
+        {
+          "PolicyName": "app-policy-008",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-008"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-svc-glue-003",
+      "Arn": "arn:aws:iam::123456789012:role/role-svc-glue-003",
+      "RoleId": "AROS00000003",
+      "Path": "/service-role/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "glue.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-004",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-004"
+        },
+        {
+          "PolicyName": "app-policy-019",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-019"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-svc-ec2-004",
+      "Arn": "arn:aws:iam::123456789012:role/role-svc-ec2-004",
+      "RoleId": "AROS00000004",
+      "Path": "/service-role/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-003",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-003"
+        },
+        {
+          "PolicyName": "app-policy-008",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-008"
+        }
+      ],
+      "RolePolicyList": []
+    },
+    {
+      "RoleName": "role-svc-lambda-005",
+      "Arn": "arn:aws:iam::123456789012:role/role-svc-lambda-005",
+      "RoleId": "AROS00000005",
+      "Path": "/service-role/",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "app-policy-004",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-004"
+        },
+        {
+          "PolicyName": "app-policy-005",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/app-policy-005"
+        }
+      ],
+      "RolePolicyList": []
+    }
+  ],
+  "Policies": [
+    {
+      "PolicyName": "ReadOnlyAccess",
+      "Arn": "arn:aws:iam::aws:policy/ReadOnlyAccess",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:Get*",
+                  "s3:List*",
+                  "ec2:Describe*",
+                  "rds:Describe*"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-000",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-000",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "secretsmanager:DescribeSecret",
+                  "rds:DescribeDBInstances",
+                  "rds:ListTagsForResource",
+                  "logs:GetLogEvents",
+                  "cloudwatch:GetMetricData"
+                ],
+                "Resource": "*"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:GetLogEvents",
+                  "cloudwatch:GetMetricData",
+                  "s3:GetObject",
+                  "dynamodb:GetItem"
+                ],
+                "Resource": "*",
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-001",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-001",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:GetFunction",
+                  "lambda:InvokeFunction",
+                  "lambda:ListFunctions",
+                  "rds:DescribeDBInstances",
+                  "rds:ListTagsForResource"
+                ],
+                "Resource": [
+                  "arn:aws:lambda:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-002",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-002",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:GetLogEvents",
+                  "cloudwatch:GetMetricData"
+                ],
+                "Resource": [
+                  "arn:aws:cloudwatch:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "secretsmanager:ListSecrets",
+                  "s3:GetObject",
+                  "s3:GetBucketLocation",
+                  "s3:PutObject",
+                  "s3:ListBucket",
+                  "rds:DescribeDBInstances"
+                ],
+                "Resource": [
+                  "arn:aws:secretsmanager:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:ListTagsForResource",
+                  "s3:GetObject",
+                  "s3:ListBucket",
+                  "s3:PutObject"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-003",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-003",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:DescribeInstances",
+                  "ec2:DescribeTags",
+                  "ec2:DescribeVolumes"
+                ],
+                "Resource": [
+                  "arn:aws:ec2:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-004",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-004",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:DescribeTags",
+                  "rds:ListTagsForResource",
+                  "dynamodb:Query",
+                  "dynamodb:GetItem",
+                  "dynamodb:Scan"
+                ],
+                "Resource": [
+                  "arn:aws:ec2:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "secretsmanager:DescribeSecret",
+                  "secretsmanager:ListSecrets",
+                  "dynamodb:Query"
+                ],
+                "Resource": [
+                  "arn:aws:secretsmanager:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetBucketLocation",
+                  "s3:ListBucket",
+                  "secretsmanager:ListSecrets",
+                  "ec2:DescribeVolumes",
+                  "ec2:DescribeInstances"
+                ],
+                "Resource": "*",
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-005",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-005",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:PutObject",
+                  "s3:GetBucketLocation",
+                  "s3:ListBucket"
+                ],
+                "Resource": "*"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:DescribeInstances",
+                  "ec2:DescribeVolumes",
+                  "ec2:DescribeTags",
+                  "rds:DescribeDBInstances",
+                  "secretsmanager:DescribeSecret"
+                ],
+                "Resource": [
+                  "arn:aws:ec2:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:GetItem",
+                  "dynamodb:Scan",
+                  "s3:GetObject"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-006",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-006",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:ListTagsForResource",
+                  "rds:DescribeDBInstances",
+                  "lambda:GetFunction",
+                  "lambda:InvokeFunction",
+                  "lambda:ListFunctions",
+                  "secretsmanager:DescribeSecret",
+                  "secretsmanager:ListSecrets"
+                ],
+                "Resource": "*"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetBucketLocation",
+                  "s3:GetObject",
+                  "s3:PutObject",
+                  "s3:ListBucket",
+                  "secretsmanager:ListSecrets",
+                  "lambda:InvokeFunction",
+                  "lambda:GetFunction"
+                ],
+                "Resource": "*",
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:InvokeFunction",
+                  "lambda:GetFunction",
+                  "lambda:ListFunctions",
+                  "logs:GetLogEvents"
+                ],
+                "Resource": [
+                  "arn:aws:lambda:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-007",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-007",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:GetItem",
+                  "dynamodb:Query",
+                  "dynamodb:Scan"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-008",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-008",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:DescribeDBInstances",
+                  "rds:ListTagsForResource"
+                ],
+                "Resource": [
+                  "arn:aws:rds:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-009",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-009",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "cloudwatch:GetMetricData",
+                  "logs:GetLogEvents"
+                ],
+                "Resource": [
+                  "arn:aws:cloudwatch:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:Scan",
+                  "dynamodb:Query",
+                  "dynamodb:GetItem",
+                  "s3:GetObject"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-010",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-010",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:GetLogEvents",
+                  "cloudwatch:GetMetricData",
+                  "lambda:InvokeFunction",
+                  "lambda:GetFunction"
+                ],
+                "Resource": [
+                  "arn:aws:cloudwatch:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:GetItem",
+                  "dynamodb:Scan",
+                  "s3:GetBucketLocation"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-011",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-011",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:ListBucket",
+                  "s3:PutObject",
+                  "s3:GetObject",
+                  "lambda:GetFunction",
+                  "lambda:ListFunctions",
+                  "lambda:InvokeFunction"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:GetLogEvents",
+                  "lambda:GetFunction"
+                ],
+                "Resource": [
+                  "arn:aws:cloudwatch:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-012",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-012",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:DescribeVolumes"
+                ],
+                "Resource": [
+                  "arn:aws:ec2:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:GetLogEvents"
+                ],
+                "Resource": [
+                  "arn:aws:cloudwatch:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-013",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-013",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:DescribeTags",
+                  "ec2:DescribeVolumes",
+                  "rds:ListTagsForResource",
+                  "rds:DescribeDBInstances"
+                ],
+                "Resource": "*",
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:PutObject",
+                  "s3:GetBucketLocation",
+                  "s3:GetObject",
+                  "logs:GetLogEvents",
+                  "lambda:GetFunction",
+                  "lambda:InvokeFunction"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-014",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-014",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:GetLogEvents"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-015",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-015",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:ListBucket",
+                  "s3:GetBucketLocation",
+                  "cloudwatch:GetMetricData",
+                  "logs:GetLogEvents"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:DescribeVolumes"
+                ],
+                "Resource": [
+                  "arn:aws:ec2:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:Scan",
+                  "dynamodb:GetItem",
+                  "secretsmanager:ListSecrets",
+                  "ec2:DescribeVolumes",
+                  "ec2:DescribeInstances",
+                  "ec2:DescribeTags"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-016",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-016",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:Scan",
+                  "dynamodb:Query",
+                  "dynamodb:GetItem",
+                  "secretsmanager:DescribeSecret",
+                  "secretsmanager:ListSecrets"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-017",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-017",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetObject",
+                  "s3:ListBucket",
+                  "s3:PutObject",
+                  "s3:GetBucketLocation",
+                  "ec2:DescribeInstances",
+                  "ec2:DescribeVolumes",
+                  "ec2:DescribeTags",
+                  "logs:GetLogEvents"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:DescribeDBInstances",
+                  "s3:GetObject",
+                  "s3:GetBucketLocation",
+                  "s3:ListBucket",
+                  "s3:PutObject"
+                ],
+                "Resource": [
+                  "arn:aws:rds:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:Scan",
+                  "dynamodb:GetItem",
+                  "logs:GetLogEvents",
+                  "rds:DescribeDBInstances",
+                  "rds:ListTagsForResource"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-018",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-018",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:InvokeFunction"
+                ],
+                "Resource": [
+                  "arn:aws:lambda:::*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:DescribeDBInstances"
+                ],
+                "Resource": [
+                  "arn:aws:rds:::*"
+                ],
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "dynamodb:Scan",
+                  "dynamodb:GetItem"
+                ],
+                "Resource": [
+                  "arn:aws:dynamodb:::*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "app-policy-019",
+      "Arn": "arn:aws:iam::123456789012:policy/app-policy-019",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 0,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:DescribeDBInstances",
+                  "rds:ListTagsForResource",
+                  "secretsmanager:DescribeSecret",
+                  "secretsmanager:ListSecrets",
+                  "logs:GetLogEvents",
+                  "cloudwatch:GetMetricData"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "_CloudGraphSec": {
+    "Synthetic": true,
+    "AccountId": "123456789012",
+    "Cloud": "aws",
+    "ScenarioName": "aws_small",
+    "Difficulty": "EASY",
+    "Seed": 11,
+    "Resources": [
+      {
+        "Arn": "arn:aws:ec2:global:123456789012:ec2-res-0000",
+        "Name": "ec2-res-0000",
+        "ResourceType": "ec2",
+        "Region": "global",
+        "SensitivityScore": 0.406,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:lambda:eu-west-1:123456789012:lambda-res-0001",
+        "Name": "lambda-res-0001",
+        "ResourceType": "lambda",
+        "Region": "eu-west-1",
+        "SensitivityScore": 0.244,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": [
+          "arn:aws:iam::123456789012:role/role-svc-lambda-005"
+        ]
+      },
+      {
+        "Arn": "arn:aws:s3:::s3-res-0002",
+        "Name": "s3-res-0002",
+        "ResourceType": "s3",
+        "Region": "us-east-1",
+        "SensitivityScore": 0.722,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:iam_role:ap-south-1:123456789012:iam_role-res-0003",
+        "Name": "iam_role-res-0003",
+        "ResourceType": "iam_role",
+        "Region": "ap-south-1",
+        "SensitivityScore": 0.6,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:iam_role:global:123456789012:iam_role-res-0004",
+        "Name": "iam_role-res-0004",
+        "ResourceType": "iam_role",
+        "Region": "global",
+        "SensitivityScore": 0.913,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:iam_role:eu-west-1:123456789012:iam_role-res-0005",
+        "Name": "iam_role-res-0005",
+        "ResourceType": "iam_role",
+        "Region": "eu-west-1",
+        "SensitivityScore": 0.486,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:iam_role:ap-south-1:123456789012:iam_role-res-0006",
+        "Name": "iam_role-res-0006",
+        "ResourceType": "iam_role",
+        "Region": "ap-south-1",
+        "SensitivityScore": 0.117,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:dynamodb:global:123456789012:dynamodb-res-0007",
+        "Name": "dynamodb-res-0007",
+        "ResourceType": "dynamodb",
+        "Region": "global",
+        "SensitivityScore": 0.521,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:s3:::s3-res-0008",
+        "Name": "s3-res-0008",
+        "ResourceType": "s3",
+        "Region": "eu-west-1",
+        "SensitivityScore": 0.907,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:iam_role:ap-south-1:123456789012:iam_role-res-0009",
+        "Name": "iam_role-res-0009",
+        "ResourceType": "iam_role",
+        "Region": "ap-south-1",
+        "SensitivityScore": 0.598,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:secretsmanager:global:123456789012:secret:secret-res-0010",
+        "Name": "secret-res-0010",
+        "ResourceType": "secret",
+        "Region": "global",
+        "SensitivityScore": 0.877,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:kms_key:us-west-2:123456789012:kms_key-res-0011",
+        "Name": "kms_key-res-0011",
+        "ResourceType": "kms_key",
+        "Region": "us-west-2",
+        "SensitivityScore": 0.503,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:s3:::s3-res-0012",
+        "Name": "s3-res-0012",
+        "ResourceType": "s3",
+        "Region": "ap-south-1",
+        "SensitivityScore": 0.695,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:rds:global:123456789012:rds-res-0013",
+        "Name": "rds-res-0013",
+        "ResourceType": "rds",
+        "Region": "global",
+        "SensitivityScore": 0.306,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:rds:us-east-1:123456789012:rds-res-0014",
+        "Name": "rds-res-0014",
+        "ResourceType": "rds",
+        "Region": "us-east-1",
+        "SensitivityScore": 0.999,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:dynamodb:global:123456789012:dynamodb-res-0015",
+        "Name": "dynamodb-res-0015",
+        "ResourceType": "dynamodb",
+        "Region": "global",
+        "SensitivityScore": 0.421,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:rds:ap-south-1:123456789012:rds-res-0016",
+        "Name": "rds-res-0016",
+        "ResourceType": "rds",
+        "Region": "ap-south-1",
+        "SensitivityScore": 0.567,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:ec2:global:123456789012:ec2-res-0017",
+        "Name": "ec2-res-0017",
+        "ResourceType": "ec2",
+        "Region": "global",
+        "SensitivityScore": 0.792,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:kms_key:us-east-1:123456789012:kms_key-res-0018",
+        "Name": "kms_key-res-0018",
+        "ResourceType": "kms_key",
+        "Region": "us-east-1",
+        "SensitivityScore": 0.296,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:s3:::s3-res-0019",
+        "Name": "s3-res-0019",
+        "ResourceType": "s3",
+        "Region": "eu-west-1",
+        "SensitivityScore": 0.172,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:kms_key:global:123456789012:kms_key-res-0020",
+        "Name": "kms_key-res-0020",
+        "ResourceType": "kms_key",
+        "Region": "global",
+        "SensitivityScore": 0.397,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:rds:us-east-1:123456789012:rds-res-0021",
+        "Name": "rds-res-0021",
+        "ResourceType": "rds",
+        "Region": "us-east-1",
+        "SensitivityScore": 0.306,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": true,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:dynamodb:eu-west-1:123456789012:dynamodb-res-0022",
+        "Name": "dynamodb-res-0022",
+        "ResourceType": "dynamodb",
+        "Region": "eu-west-1",
+        "SensitivityScore": 0.324,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:kms_key:us-west-2:123456789012:kms_key-res-0023",
+        "Name": "kms_key-res-0023",
+        "ResourceType": "kms_key",
+        "Region": "us-west-2",
+        "SensitivityScore": 0.203,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      },
+      {
+        "Arn": "arn:aws:s3:::s3-res-0024",
+        "Name": "s3-res-0024",
+        "ResourceType": "s3",
+        "Region": "us-west-2",
+        "SensitivityScore": 0.316,
+        "IsPubliclyAccessible": false,
+        "ContainsSecrets": false,
+        "DelegatesTo": []
+      }
+    ],
+    "PrincipalMeta": {
+      "arn:aws:iam::123456789012:group/group-dev-0": {
+        "mfa_enabled": true,
+        "access_key_age_days": 398,
+        "last_used_days": 11,
+        "cross_account": true,
+        "privilege_level": 0.2,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:group/group-ops-1": {
+        "mfa_enabled": false,
+        "access_key_age_days": 164,
+        "last_used_days": 181,
+        "cross_account": false,
+        "privilege_level": 0.2,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:group/group-data-2": {
+        "mfa_enabled": false,
+        "access_key_age_days": 62,
+        "last_used_days": 261,
+        "cross_account": false,
+        "privilege_level": 0.2,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:group/group-sec-3": {
+        "mfa_enabled": true,
+        "access_key_age_days": 324,
+        "last_used_days": 211,
+        "cross_account": false,
+        "privilege_level": 0.2,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:group/group-qa-4": {
+        "mfa_enabled": false,
+        "access_key_age_days": 273,
+        "last_used_days": 111,
+        "cross_account": false,
+        "privilege_level": 0.2,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0000": {
+        "mfa_enabled": false,
+        "access_key_age_days": 68,
+        "last_used_days": 122,
+        "cross_account": false,
+        "privilege_level": 0.399,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0001": {
+        "mfa_enabled": true,
+        "access_key_age_days": 321,
+        "last_used_days": 9,
+        "cross_account": false,
+        "privilege_level": 0.297,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0002": {
+        "mfa_enabled": false,
+        "access_key_age_days": 246,
+        "last_used_days": 54,
+        "cross_account": true,
+        "privilege_level": 0.342,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0003": {
+        "mfa_enabled": false,
+        "access_key_age_days": 344,
+        "last_used_days": 48,
+        "cross_account": false,
+        "privilege_level": 0.344,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0004": {
+        "mfa_enabled": true,
+        "access_key_age_days": 220,
+        "last_used_days": 107,
+        "cross_account": false,
+        "privilege_level": 0.213,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0005": {
+        "mfa_enabled": true,
+        "access_key_age_days": 99,
+        "last_used_days": 84,
+        "cross_account": false,
+        "privilege_level": 0.309,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0006": {
+        "mfa_enabled": false,
+        "access_key_age_days": 132,
+        "last_used_days": 143,
+        "cross_account": false,
+        "privilege_level": 0.394,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0007": {
+        "mfa_enabled": false,
+        "access_key_age_days": 391,
+        "last_used_days": 92,
+        "cross_account": false,
+        "privilege_level": 0.293,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0008": {
+        "mfa_enabled": true,
+        "access_key_age_days": 207,
+        "last_used_days": 291,
+        "cross_account": false,
+        "privilege_level": 0.155,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0009": {
+        "mfa_enabled": true,
+        "access_key_age_days": 205,
+        "last_used_days": 258,
+        "cross_account": true,
+        "privilege_level": 0.309,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0010": {
+        "mfa_enabled": true,
+        "access_key_age_days": 260,
+        "last_used_days": 212,
+        "cross_account": false,
+        "privilege_level": 0.367,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0011": {
+        "mfa_enabled": false,
+        "access_key_age_days": 197,
+        "last_used_days": 81,
+        "cross_account": false,
+        "privilege_level": 0.284,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0012": {
+        "mfa_enabled": true,
+        "access_key_age_days": 187,
+        "last_used_days": 271,
+        "cross_account": false,
+        "privilege_level": 0.234,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0013": {
+        "mfa_enabled": false,
+        "access_key_age_days": 27,
+        "last_used_days": 161,
+        "cross_account": false,
+        "privilege_level": 0.193,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0014": {
+        "mfa_enabled": false,
+        "access_key_age_days": 124,
+        "last_used_days": 23,
+        "cross_account": false,
+        "privilege_level": 0.217,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0015": {
+        "mfa_enabled": true,
+        "access_key_age_days": 26,
+        "last_used_days": 182,
+        "cross_account": false,
+        "privilege_level": 0.209,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0016": {
+        "mfa_enabled": true,
+        "access_key_age_days": 214,
+        "last_used_days": 186,
+        "cross_account": false,
+        "privilege_level": 0.142,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0017": {
+        "mfa_enabled": true,
+        "access_key_age_days": 183,
+        "last_used_days": 140,
+        "cross_account": false,
+        "privilege_level": 0.158,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0018": {
+        "mfa_enabled": true,
+        "access_key_age_days": 334,
+        "last_used_days": 100,
+        "cross_account": false,
+        "privilege_level": 0.116,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0019": {
+        "mfa_enabled": true,
+        "access_key_age_days": 277,
+        "last_used_days": 142,
+        "cross_account": true,
+        "privilege_level": 0.268,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0020": {
+        "mfa_enabled": true,
+        "access_key_age_days": 173,
+        "last_used_days": 175,
+        "cross_account": false,
+        "privilege_level": 0.219,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0021": {
+        "mfa_enabled": true,
+        "access_key_age_days": 382,
+        "last_used_days": 132,
+        "cross_account": false,
+        "privilege_level": 0.319,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0022": {
+        "mfa_enabled": false,
+        "access_key_age_days": 94,
+        "last_used_days": 218,
+        "cross_account": false,
+        "privilege_level": 0.316,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0023": {
+        "mfa_enabled": false,
+        "access_key_age_days": 153,
+        "last_used_days": 4,
+        "cross_account": true,
+        "privilege_level": 0.22,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0024": {
+        "mfa_enabled": true,
+        "access_key_age_days": 73,
+        "last_used_days": 112,
+        "cross_account": false,
+        "privilege_level": 0.317,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0025": {
+        "mfa_enabled": false,
+        "access_key_age_days": 224,
+        "last_used_days": 271,
+        "cross_account": false,
+        "privilege_level": 0.379,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0026": {
+        "mfa_enabled": true,
+        "access_key_age_days": 186,
+        "last_used_days": 202,
+        "cross_account": false,
+        "privilege_level": 0.177,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0027": {
+        "mfa_enabled": false,
+        "access_key_age_days": 144,
+        "last_used_days": 11,
+        "cross_account": false,
+        "privilege_level": 0.112,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0028": {
+        "mfa_enabled": true,
+        "access_key_age_days": 279,
+        "last_used_days": 156,
+        "cross_account": false,
+        "privilege_level": 0.332,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0029": {
+        "mfa_enabled": false,
+        "access_key_age_days": 73,
+        "last_used_days": 49,
+        "cross_account": false,
+        "privilege_level": 0.08,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0030": {
+        "mfa_enabled": true,
+        "access_key_age_days": 170,
+        "last_used_days": 69,
+        "cross_account": false,
+        "privilege_level": 0.211,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0031": {
+        "mfa_enabled": true,
+        "access_key_age_days": 1,
+        "last_used_days": 193,
+        "cross_account": false,
+        "privilege_level": 0.395,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0032": {
+        "mfa_enabled": true,
+        "access_key_age_days": 379,
+        "last_used_days": 83,
+        "cross_account": false,
+        "privilege_level": 0.197,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0033": {
+        "mfa_enabled": false,
+        "access_key_age_days": 30,
+        "last_used_days": 241,
+        "cross_account": false,
+        "privilege_level": 0.152,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0034": {
+        "mfa_enabled": true,
+        "access_key_age_days": 18,
+        "last_used_days": 160,
+        "cross_account": false,
+        "privilege_level": 0.056,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0035": {
+        "mfa_enabled": true,
+        "access_key_age_days": 94,
+        "last_used_days": 143,
+        "cross_account": false,
+        "privilege_level": 0.258,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0036": {
+        "mfa_enabled": true,
+        "access_key_age_days": 68,
+        "last_used_days": 197,
+        "cross_account": false,
+        "privilege_level": 0.127,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0037": {
+        "mfa_enabled": true,
+        "access_key_age_days": 164,
+        "last_used_days": 74,
+        "cross_account": false,
+        "privilege_level": 0.105,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0038": {
+        "mfa_enabled": true,
+        "access_key_age_days": 76,
+        "last_used_days": 65,
+        "cross_account": false,
+        "privilege_level": 0.112,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:user/user-0039": {
+        "mfa_enabled": false,
+        "access_key_age_days": 278,
+        "last_used_days": 259,
+        "cross_account": false,
+        "privilege_level": 0.079,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-000": {
+        "mfa_enabled": true,
+        "access_key_age_days": 19,
+        "last_used_days": 278,
+        "cross_account": false,
+        "privilege_level": 0.413,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-001": {
+        "mfa_enabled": true,
+        "access_key_age_days": 239,
+        "last_used_days": 34,
+        "cross_account": false,
+        "privilege_level": 0.13,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-002": {
+        "mfa_enabled": true,
+        "access_key_age_days": 363,
+        "last_used_days": 243,
+        "cross_account": false,
+        "privilege_level": 0.105,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-003": {
+        "mfa_enabled": false,
+        "access_key_age_days": 383,
+        "last_used_days": 152,
+        "cross_account": false,
+        "privilege_level": 0.351,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-004": {
+        "mfa_enabled": true,
+        "access_key_age_days": 158,
+        "last_used_days": 140,
+        "cross_account": false,
+        "privilege_level": 0.251,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-005": {
+        "mfa_enabled": true,
+        "access_key_age_days": 322,
+        "last_used_days": 91,
+        "cross_account": false,
+        "privilege_level": 0.349,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-006": {
+        "mfa_enabled": true,
+        "access_key_age_days": 63,
+        "last_used_days": 222,
+        "cross_account": false,
+        "privilege_level": 0.14,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-007": {
+        "mfa_enabled": true,
+        "access_key_age_days": 169,
+        "last_used_days": 211,
+        "cross_account": false,
+        "privilege_level": 0.428,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-008": {
+        "mfa_enabled": true,
+        "access_key_age_days": 225,
+        "last_used_days": 54,
+        "cross_account": false,
+        "privilege_level": 0.176,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-009": {
+        "mfa_enabled": false,
+        "access_key_age_days": 81,
+        "last_used_days": 129,
+        "cross_account": false,
+        "privilege_level": 0.43,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-010": {
+        "mfa_enabled": true,
+        "access_key_age_days": 101,
+        "last_used_days": 264,
+        "cross_account": false,
+        "privilege_level": 0.305,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-app-011": {
+        "mfa_enabled": true,
+        "access_key_age_days": 213,
+        "last_used_days": 170,
+        "cross_account": false,
+        "privilege_level": 0.155,
+        "is_service": false
+      },
+      "arn:aws:iam::123456789012:role/role-svc-glue-000": {
+        "mfa_enabled": false,
+        "access_key_age_days": 231,
+        "last_used_days": 69,
+        "cross_account": false,
+        "privilege_level": 0.553,
+        "is_service": true
+      },
+      "arn:aws:iam::123456789012:role/role-svc-lambda-001": {
+        "mfa_enabled": false,
+        "access_key_age_days": 381,
+        "last_used_days": 171,
+        "cross_account": false,
+        "privilege_level": 0.267,
+        "is_service": true
+      },
+      "arn:aws:iam::123456789012:role/role-svc-lambda-002": {
+        "mfa_enabled": false,
+        "access_key_age_days": 186,
+        "last_used_days": 123,
+        "cross_account": false,
+        "privilege_level": 0.474,
+        "is_service": true
+      },
+      "arn:aws:iam::123456789012:role/role-svc-glue-003": {
+        "mfa_enabled": false,
+        "access_key_age_days": 39,
+        "last_used_days": 232,
+        "cross_account": true,
+        "privilege_level": 0.439,
+        "is_service": true
+      },
+      "arn:aws:iam::123456789012:role/role-svc-ec2-004": {
+        "mfa_enabled": false,
+        "access_key_age_days": 377,
+        "last_used_days": 195,
+        "cross_account": false,
+        "privilege_level": 0.502,
+        "is_service": true
+      },
+      "arn:aws:iam::123456789012:role/role-svc-lambda-005": {
+        "mfa_enabled": false,
+        "access_key_age_days": 16,
+        "last_used_days": 73,
+        "cross_account": false,
+        "privilege_level": 0.365,
+        "is_service": true
+      }
+    },
+    "InjectedAttacks": [
+      {
+        "attack_id": "attack-002",
+        "pattern_id": "attach_role_admin",
+        "technique": "iam:AttachRolePolicy -> attach AdministratorAccess to role",
+        "mitre": "T1098",
+        "severity": 0.93,
+        "source_principal": "arn:aws:iam::123456789012:user/user-0020",
+        "policy_key": "arn:aws:iam::123456789012:user/user-0020#inline#privesc-001",
+        "actions": [
+          "iam:AttachRolePolicy"
+        ],
+        "target_resource": null,
+        "role_chain": [
+          "arn:aws:iam::123456789012:user/user-0020"
+        ],
+        "hops": 1
+      },
+      {
+        "attack_id": "attack-004",
+        "pattern_id": "attach_admin",
+        "technique": "iam:AttachUserPolicy -> attach AdministratorAccess",
+        "mitre": "T1098",
+        "severity": 0.95,
+        "source_principal": "arn:aws:iam::123456789012:user/user-0001",
+        "policy_key": "arn:aws:iam::123456789012:user/user-0001#inline#privesc-003",
+        "actions": [
+          "iam:AttachUserPolicy"
+        ],
+        "target_resource": null,
+        "role_chain": [
+          "arn:aws:iam::123456789012:user/user-0001"
+        ],
+        "hops": 1
+      },
+      {
+        "attack_id": "attack-006",
+        "pattern_id": "passrole_cloudformation",
+        "technique": "iam:PassRole -> CloudFormation CreateStack",
+        "mitre": "T1078.004",
+        "severity": 0.85,
+        "source_principal": "arn:aws:iam::123456789012:user/user-0034",
+        "policy_key": "arn:aws:iam::123456789012:user/user-0034#inline#privesc-005",
+        "actions": [
+          "iam:PassRole",
+          "cloudformation:CreateStack"
+        ],
+        "target_resource": null,
+        "role_chain": [
+          "arn:aws:iam::123456789012:user/user-0034"
+        ],
+        "hops": 1
+      }
+    ]
+  }
+}

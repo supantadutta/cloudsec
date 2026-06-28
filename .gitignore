@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Generated ML artifacts (regenerable via build scripts / training)
+cloudgraphsec/data/processed/*.pt
+cloudgraphsec/data/raw/*.json
+cloudgraphsec/gnn/checkpoints/*.pt
+*.pth
+
+# Reports / scan outputs
+cloudgraphsec/api/_scans/
+*.pdf
+
+# OS
+.DS_Store
